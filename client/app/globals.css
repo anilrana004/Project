@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: system-ui, sans-serif;
+  }
+  
+  /* Custom scrollbar for webkit browsers */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-blue-600 to-indigo-700 hover:from-blue-700 hover:to-indigo-800 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2;
+  }
+  
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 placeholder-gray-400;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-lg p-6 border border-gray-100;
+  }
+  
+  /* Enhanced card with backdrop blur */
+  .card-glass {
+    @apply backdrop-blur-sm bg-white/90 border border-white/20 shadow-xl;
+  }
+  
+  /* Logo container styles */
+  .logo-container {
+    @apply mx-auto bg-gradient-to-br from-blue-600 to-indigo-700 rounded-2xl flex items-center justify-center shadow-lg;
+  }
+  
+  /* Icon styles for form fields */
+  .field-icon {
+    @apply h-4 w-4 text-gray-500;
+  }
+  
+  /* Error indicator styles */
+  .error-indicator {
+    @apply w-1.5 h-1.5 bg-red-500 rounded-full;
+  }
+  
+  /* Loading spinner styles */
+  .loading-spinner {
+    @apply animate-spin rounded-full border-b-2 border-white;
+  }
+  
+  /* Enhanced button hover effects */
+  .btn-hover-effect {
+    @apply transform hover:-translate-y-0.5 transition-all duration-200;
+  }
+}
